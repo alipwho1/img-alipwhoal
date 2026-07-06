@@ -27,7 +27,7 @@ export default function Home() {
         <p className="mt-6 max-w-xl text-paper/60 text-base sm:text-lg leading-relaxed">
           MediaHost adalah API sederhana untuk meng-host gambar dan video. Deploy
           sendiri di Vercel, terbitkan API key sendiri, dan bagikan link yang
-          langsung bisa diakses siapa saja.
+          langsung bisa diakses siapa bae/saja.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
@@ -109,7 +109,7 @@ export default function Home() {
       <footer className="border-t border-line">
         <div className="mx-auto max-w-6xl px-6 py-8 flex flex-col sm:flex-row justify-between gap-3 text-xs font-mono text-paper/40">
           <span>MediaHost — MIT licensed, self-hosted media uploader.</span>
-          <span>built for developers · deploy your own instance</span>
+          <span>built for user tercinta · we love alip dakfys</span>
         </div>
       </footer>
     </main>
