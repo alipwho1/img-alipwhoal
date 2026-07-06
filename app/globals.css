@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0c0f0d;
+  color: #ede7dd;
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(69, 199, 214, 0.06), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(255, 179, 71, 0.05), transparent 45%);
+}
+
+::selection {
+  background: #ffb347;
+  color: #0c0f0d;
+}
+
+/* Sprocket / film-strip perforation border, used on the upload console */
+.sprocket-frame {
+  position: relative;
+  border: 1px solid rgba(237, 231, 221, 0.14);
+}
+.sprocket-frame::before,
+.sprocket-frame::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 18px;
+  background-image: radial-gradient(
+    circle,
+    rgba(12, 15, 13, 0.9) 3px,
+    transparent 3.2px
+  );
+  background-size: 22px 18px;
+  background-position: 8px center;
+  background-color: rgba(237, 231, 221, 0.1);
+}
+.sprocket-frame::before {
+  top: 0;
+}
+.sprocket-frame::after {
+  bottom: 0;
+}
+
+.cursor-caret::after {
+  content: '_';
+  animation: blink 1s step-end infinite;
+  color: #ffb347;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(237, 231, 221, 0.15);
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #45c7d6;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
